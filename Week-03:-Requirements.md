@@ -1,0 +1,3 @@
+# Requirements
+## Functional Requirements
+Functional requirements outline the specific interactions, features, and capabilities a software system must have to meet the users' needs and achieve its intended purpose. These requirements describe what the system should do, focusing on its functionality and the interactions between users and the system. Functional requirements for the recipe application can be accessed through a [Google Docs](https://docs.google.com/document/d/1XbOC1imTGQPIQ1ibVUpq1EPT7CFl7DmKuzDYqJI0qoo/edit?usp=sharing) due to the limitations of markdown language for multilevel numbering.
