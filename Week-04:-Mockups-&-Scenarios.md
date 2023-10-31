@@ -13,7 +13,7 @@ On the registration page, users can sign up for our system by providing their na
 
 ## Profile page
 On the profile page, users have the option to edit their height, weight, dietary preferences, and diet goals. They can also change their password as needed. Additionally, users can personalize their profile by uploading an image and adding a description about themselves.
-![Profile Page](https://github.com/ahmadrezasam/SWE-573-Project/assets/90264086/366fcc73-e353-4ae5-bfd5-a4ce8ed9f30b)
+![Profile Page](https://github.com/ahmadrezasam/SWE-573-Project/assets/90264086/deefcf12-d354-4239-843f-5045ea3837b5)
 
 # User scenarios
 ## User scenario #1
